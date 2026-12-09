@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmet Turan Koçak — Developer Portal</title>
+  <link rel="stylesheet" href="./cardex/styles.css" />
+</head>
+<body class="lang-tr">
+  <div class="container">
+    <header class="topbar">
+      <a href="./" class="brand">
+        <span class="brand-badge">AK</span>
+        <span>Ahmet Turan Koçak</span>
+      </a>
+      <div class="nav-actions">
+        <a href="./cardex/" class="nav-link" data-lang="tr">CarDex Yasal Merkez</a>
+        <a href="./cardex/" class="nav-link" data-lang="en">CarDex Legal Hub</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="hero-tag" data-lang="tr">Geliştirici &amp; Uygulama Portalı</span>
+      <span class="hero-tag" data-lang="en">Developer &amp; App Portal</span>
+      <h1 data-lang="tr">Ahmet Turan Koçak — Mobil Uygulamalar</h1>
+      <h1 data-lang="en">Ahmet Turan Koçak — Mobile Applications</h1>
+      <p class="subtitle" data-lang="tr">
+        CarDex ve diğer geliştirici projelerine ait yasal belgeler, gizlilik politikaları ve destek kanalları.
+      </p>
+      <p class="subtitle" data-lang="en">
+        Official legal documents, privacy policies, and support channels for CarDex and developer projects.
+      </p>
+    </section>
+
+    <div class="grid">
+      <a href="./cardex/" class="card-link">
+        <h2>CarDex</h2>
+        <p data-lang="tr">
+          Araç bakım, yakıt/AdBlue, akıllı aşınma takibi, yasal hatırlatmalar ve ekspertiz yönetimi uygulaması.
+        </p>
+        <p data-lang="en">
+          Vehicle maintenance, fuel/AdBlue, smart wear tracking, legal reminders, and inspection management app.
+        </p>
+      </a>
+
+      <div class="card">
+        <h2 data-lang="tr">Geliştirici Desteği</h2>
+        <h2 data-lang="en">Developer Support</h2>
+        <p data-lang="tr">
+          Sorularınız, geri bildirimleriniz veya KVKK/veri silme talepleriniz için doğrudan ulaşabilirsiniz:
+        </p>
+        <p data-lang="en">
+          For questions, feedback, or privacy/data deletion requests, please contact:
+        </p>
+        <p>
+          <a href="mailto:DEVELOPER_EMAIL_BURAYA@gmail.com">DEVELOPER_EMAIL_BURAYA@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 data-lang="tr">Hızlı Bağlantılar — CarDex</h2>
+      <h2 data-lang="en">Quick Links — CarDex</h2>
+      <p>
+        <a href="https://aturankocak.github.io/cardex/" data-lang="tr">CarDex Yasal Merkezi Aç</a>
+        <a href="https://aturankocak.github.io/cardex/" data-lang="en">Open CarDex Legal Hub</a>
+        &nbsp;·&nbsp;
+        <a href="https://aturankocak.github.io/cardex/privacy.html" data-lang="tr">Gizlilik Politikası &amp; KVKK</a>
+        <a href="https://aturankocak.github.io/cardex/privacy.html" data-lang="en">Privacy Policy</a>
+        &nbsp;·&nbsp;
+        <a href="https://aturankocak.github.io/cardex/terms.html" data-lang="tr">Kullanım Koşulları</a>
+        <a href="https://aturankocak.github.io/cardex/terms.html" data-lang="en">Terms of Use</a>
+        &nbsp;·&nbsp;
+        <a href="https://aturankocak.github.io/cardex/delete-account.html" data-lang="tr">Hesap ve Veri Silme</a>
+        <a href="https://aturankocak.github.io/cardex/delete-account.html" data-lang="en">Account Deletion</a>
+      </p>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 Ahmet Turan Koçak</span>
+      <span><a href="./app-ads.txt">app-ads.txt</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem('cardex_legal_lang');
+      var initial = saved === 'en' || saved === 'tr' ? saved : 'tr';
+      function applyLang(lang) {
+        document.body.classList.remove('lang-tr', 'lang-en');
+        document.body.classList.add('lang-' + lang);
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-set-lang') === lang);
+        });
+        localStorage.setItem('cardex_legal_lang', lang);
+      }
+      document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+      applyLang(initial);
+    })();
+  </script>
+</body>
+</html>
