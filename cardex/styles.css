@@ -403,21 +403,21 @@ h1 {
 }
 
 .icon-badge {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  background: rgba(0, 212, 255, 0.1);
-  border: 1px solid rgba(0, 212, 255, 0.25);
+  width: auto;
+  height: auto;
+  background: transparent;
+  border: none;
   color: var(--accent-cyan);
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   flex-shrink: 0;
+  margin-bottom: 2px;
 }
 
 .icon-badge.danger {
-  background: rgba(239, 68, 68, 0.12);
-  border-color: rgba(239, 68, 68, 0.3);
+  background: transparent;
+  border: none;
   color: #F87171;
 }
 
@@ -545,13 +545,10 @@ h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: rgba(0, 212, 255, 0.12);
-  border: 1px solid rgba(0, 212, 255, 0.28);
+  background: transparent;
+  border: none;
   color: var(--accent-cyan);
-  font-size: 0.82rem;
+  font-size: 0.95rem;
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -604,12 +601,10 @@ h1 {
 }
 
 .step-circle {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent-blue), #0284C7);
-  color: #FFFFFF;
-  font-size: 0.82rem;
+  background: transparent;
+  border: none;
+  color: var(--accent-cyan);
+  font-size: 0.92rem;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
