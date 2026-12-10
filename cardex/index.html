@@ -3,104 +3,227 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CarDex — Yasal Merkez / Legal Hub</title>
+  <title>CarDex — Akıllı Araç Bakım ve Garaj Yönetimi</title>
+  <meta name="description" content="CarDex resmi vitrin ve yasal merkezi: Gizlilik Politikası, KVKK Aydınlatma Metni, Kullanım Koşulları ve Hesap Silme." />
+  <meta name="theme-color" content="#0B121E" />
+  <meta property="og:title" content="CarDex — Smart Vehicle Maintenance &amp; Garage Management" />
+  <meta property="og:description" content="Akıllı bakım takibi, dijital garaj, harcama/yakıt kayıtları ve resmi yasal belgeler." />
+  <meta property="og:image" content="https://aturankocak.github.io/cardex/assets/logo-full.png" />
   <link rel="icon" type="image/png" href="./assets/logo.png" />
-  <meta property="og:image" content="https://aturankocak.github.io/cardex/assets/logo.png" />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body class="lang-tr">
-  <div class="container">
-    <header class="topbar">
+  <header class="site-header">
+    <div class="header-inner">
       <a href="./" class="brand">
-        <img src="./assets/logo.png" alt="CarDex Logo" width="32" height="32" class="brand-logo" />
-        <span>CarDex</span>
+        <img src="./assets/logo.png" alt="CarDex Emblem" width="36" height="36" class="brand-logo" />
+        <span class="brand-name">CarDex</span>
       </a>
-      <div class="nav-actions">
-        <a href="./privacy.html" class="nav-link" data-lang="tr">Gizlilik</a>
-        <a href="./privacy.html" class="nav-link" data-lang="en">Privacy</a>
-        <a href="./terms.html" class="nav-link" data-lang="tr">Koşullar</a>
-        <a href="./terms.html" class="nav-link" data-lang="en">Terms</a>
-        <a href="./delete-account.html" class="nav-link" data-lang="tr">Hesap Silme</a>
-        <a href="./delete-account.html" class="nav-link" data-lang="en">Delete Account</a>
+      <div class="header-right">
+        <nav class="nav-links" data-nav-links aria-label="Primary">
+          <a href="./" class="nav-link active" data-lang="tr">Ana Sayfa</a>
+          <a href="./" class="nav-link active" data-lang="en">Home</a>
+          <a href="./privacy.html" class="nav-link" data-lang="tr">Gizlilik</a>
+          <a href="./privacy.html" class="nav-link" data-lang="en">Privacy</a>
+          <a href="./terms.html" class="nav-link" data-lang="tr">Koşullar</a>
+          <a href="./terms.html" class="nav-link" data-lang="en">Terms</a>
+          <a href="./delete-account.html" class="nav-link" data-lang="tr">Hesap Silme</a>
+          <a href="./delete-account.html" class="nav-link" data-lang="en">Delete Account</a>
+        </nav>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
           <button type="button" class="lang-btn" data-set-lang="en">EN</button>
         </div>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <section class="hero">
-      <span class="hero-tag" data-lang="tr">Resmi Yasal Merkez</span>
-      <span class="hero-tag" data-lang="en">Official Legal Hub</span>
-      <h1 data-lang="tr">CarDex Yasal Belgeler ve Destek</h1>
-      <h1 data-lang="en">CarDex Legal Documents &amp; Support</h1>
-      <p class="subtitle" data-lang="tr">
-        CarDex mobil uygulaması için KVKK (6698 sayılı Kanun), Google Play, Apple App Store ve AdMob uyumlu resmi bilgilendirme sayfaları.
-      </p>
-      <p class="subtitle" data-lang="en">
-        Official compliance pages for the CarDex mobile app, aligned with KVKK (Law No. 6698), Google Play, Apple App Store, and AdMob.
-      </p>
-      <div class="meta-row">
-        <span data-lang="tr">Veri Sorumlusu: Ahmet Turan Koçak</span>
-        <span data-lang="en">Data Controller: Ahmet Turan Koçak</span>
-        <span>E-posta / Email: <a href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a></span>
+  <main class="container">
+    <section class="hero-showcase">
+      <div class="hero-split">
+        <div>
+          <span class="pill-badge" data-lang="tr">Resmi Uygulama &amp; Yasal Merkez</span>
+          <span class="pill-badge" data-lang="en">Official App &amp; Legal Hub</span>
+          <h1 data-lang="tr">Akıllı Araç Bakım ve Garaj Yönetimi</h1>
+          <h1 data-lang="en">Smart Vehicle Maintenance &amp; Garage Management</h1>
+          <p class="subtitle" data-lang="tr">
+            Otomobil, ticari araç ve motosikletleriniz için bakım geçmişi, aşınma tahmini, yakıt/AdBlue takibi, AI fiş tarama ve yasal hatırlatıcılar tek bir dijital garajda.
+          </p>
+          <p class="subtitle" data-lang="en">
+            Maintenance history, wear prediction, fuel &amp; AdBlue logs, AI receipt scanning, and legal reminders for cars, commercial vehicles, and motorcycles in one digital garage.
+          </p>
+          <div class="cta-row">
+            <a href="./privacy.html" class="btn btn-primary" data-lang="tr">Gizlilik Politikası &amp; KVKK</a>
+            <a href="./privacy.html" class="btn btn-primary" data-lang="en">Privacy Policy &amp; KVKK</a>
+            <a href="mailto:ahmetkck0658@gmail.com" class="btn btn-secondary" data-lang="tr">Geliştirici Desteği</a>
+            <a href="mailto:ahmetkck0658@gmail.com" class="btn btn-secondary" data-lang="en">Developer Support</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-logo-frame">
+            <img src="./assets/logo-full.png" alt="CarDex Brand Logo" width="240" height="240" class="hero-logo-img" />
+          </div>
+        </div>
       </div>
     </section>
 
-    <div class="grid">
-      <a href="./privacy.html" class="card-link">
-        <h2 data-lang="tr">Gizlilik Politikası &amp; KVKK</h2>
-        <h2 data-lang="en">Privacy Policy &amp; KVKK Notice</h2>
-        <p data-lang="tr">
-          Toplanan veriler, kamera/fotoğraf/bildirim/ATT izinleri, üçüncü taraf işleyiciler (AdMob, Gemini API, Brevo) ve KVKK Madde 11 haklarınız.
-        </p>
-        <p data-lang="en">
-          Collected data categories, Camera/Photo/Notification/ATT permissions, third-party processors (AdMob, Gemini API, Brevo), and user rights.
-        </p>
-      </a>
-
-      <a href="./terms.html" class="card-link">
-        <h2 data-lang="tr">Kullanım Koşulları</h2>
-        <h2 data-lang="en">Terms of Use</h2>
-        <p data-lang="tr">
-          Akıllı aşınma takibi, OCR fiş tarama, yasal hatırlatmalar ve PDF raporlarına ilişkin bilgilendirme ve sorumluluk sınırları.
-        </p>
-        <p data-lang="en">
-          Informational disclaimers for Smart Tracking, OCR receipt scanning, legal reminders, PDF exports, and acceptable use terms.
-        </p>
-      </a>
-
-      <a href="./delete-account.html" class="card-link">
-        <h2 data-lang="tr">Hesap ve Veri Silme</h2>
-        <h2 data-lang="en">Account &amp; Data Deletion</h2>
-        <p data-lang="tr">
-          Uygulama içinden anında hesap silme adımları ve uygulamayı kaldıran kullanıcılar için e-posta ile kalıcı veri silme talebi.
-        </p>
-        <p data-lang="en">
-          Step-by-step in-app account deletion instructions and email fallback process for users who uninstalled the app.
-        </p>
-      </a>
-
-      <div class="card">
-        <h2 data-lang="tr">Geliştirici Desteği</h2>
-        <h2 data-lang="en">Developer Support</h2>
-        <p data-lang="tr">
-          Teknik destek, hata bildirimi veya veri gizliliği başvuruları için e-posta gönderebilirsiniz:
-        </p>
-        <p data-lang="en">
-          For technical support, bug reports, or privacy inquiries, please email:
-        </p>
-        <p>
-          <a class="btn" href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a>
-        </p>
-      </div>
+    <div class="section-heading">
+      <h2 data-lang="tr">Öne Çıkan Özellikler</h2>
+      <h2 data-lang="en">Key Capabilities</h2>
     </div>
 
-    <footer class="footer">
-      <span>© 2026 CarDex — Ahmet Turan Koçak</span>
-      <span><a href="../">aturankocak.github.io</a></span>
+    <section class="grid-2">
+      <article class="feature-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Akıllı Bakım Takibi</h3>
+        <h3 data-lang="en">Smart Maintenance Tracking</h3>
+        <p data-lang="tr">Kilometre ve kullanım alışkanlıklarına göre kritik parça aşınma durumunu izleyin, servis faturalarını AI OCR ile saniyeler içinde kaydedin.</p>
+        <p data-lang="en">Track component wear based on mileage and usage patterns, and log service invoices in seconds with AI-assisted OCR scanning.</p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5 12 4l9 6.5" />
+            <path d="M5 9.5V20h14V9.5" />
+            <path d="M9 20v-6h6v6" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Dijital Garaj</h3>
+        <h3 data-lang="en">Digital Garage</h3>
+        <p data-lang="tr">Otomobil, hafif/ağır ticari ve motosikletlerinizi tek hesapta yönetin; kaporta/durum ekspertizi ve PDF raporlarını her an yanınızda taşıyın.</p>
+        <p data-lang="en">Manage cars, light/heavy commercial vehicles, and motorcycles in one place with condition inspection records and exportable PDF reports.</p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 22h12" />
+            <path d="M4 9h10" />
+            <path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18" />
+            <path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Harcama &amp; Yakıt Kaydı</h3>
+        <h3 data-lang="en">Expense &amp; Fuel Logging</h3>
+        <p data-lang="tr">Yakıt ve AdBlue dolumlarını fiş tarama ile hızlıca ekleyin; kilometre başı maliyet ve aylık gider dağılımını net grafiklerle inceleyin.</p>
+        <p data-lang="en">Log fuel and AdBlue refills quickly via receipt scanning and analyze cost-per-kilometer and monthly expense breakdowns.</p>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Zamanında Hatırlatıcılar</h3>
+        <h3 data-lang="en">Timely Reminders</h3>
+        <p data-lang="tr">TÜVTÜRK muayene, trafik sigortası, kasko, K1-K2/SRC/takograf ve kış lastiği tarihlerini kaçırmadan zamanında bildirim alın.</p>
+        <p data-lang="en">Never miss TÜVTÜRK inspections, insurance renewals, K1-K2/SRC/tachograph deadlines, or winter tire transitions with proactive alerts.</p>
+      </article>
+    </section>
+
+    <div class="section-heading">
+      <h2 data-lang="tr">Yasal Belgeler ve Güven</h2>
+      <h2 data-lang="en">Legal &amp; Trust Center</h2>
+    </div>
+
+    <section class="grid-3">
+      <a href="./privacy.html" class="action-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Gizlilik Politikası &amp; KVKK</h3>
+        <h3 data-lang="en">Privacy Policy &amp; KVKK</h3>
+        <p data-lang="tr">Toplanan veriler, uygulama izinleri, üçüncü taraf işleyiciler (AdMob, Gemini, Brevo) ve KVKK Madde 11 haklarınız.</p>
+        <p data-lang="en">Data categories collected, permissions, third-party processors (AdMob, Gemini, Brevo), and KVKK/GDPR rights.</p>
+        <span class="card-arrow" data-lang="tr">Belgeyi Oku &rarr;</span>
+        <span class="card-arrow" data-lang="en">Read Policy &rarr;</span>
+      </a>
+
+      <a href="./terms.html" class="action-card">
+        <div class="icon-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Kullanım Koşulları</h3>
+        <h3 data-lang="en">Terms of Use</h3>
+        <p data-lang="tr">Akıllı takip tahminleri, OCR sonuçları, hatırlatmalar ve PDF raporlarına ilişkin bilgilendirme ve sorumluluk sınırları.</p>
+        <p data-lang="en">Informational disclaimers for Smart Tracking, OCR extractions, reminders, PDF reports, and acceptable use.</p>
+        <span class="card-arrow" data-lang="tr">Koşulları Oku &rarr;</span>
+        <span class="card-arrow" data-lang="en">Read Terms &rarr;</span>
+      </a>
+
+      <a href="./delete-account.html" class="action-card">
+        <div class="icon-badge danger" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="8.5" cy="7" r="4" />
+            <line x1="18" y1="8" x2="23" y2="13" />
+            <line x1="23" y1="8" x2="18" y2="13" />
+          </svg>
+        </div>
+        <h3 data-lang="tr">Hesap ve Veri Silme</h3>
+        <h3 data-lang="en">Account &amp; Data Deletion</h3>
+        <p data-lang="tr">Uygulama içinden anında hesap silme adımları ve uygulamayı kaldıran kullanıcılar için e-posta ile silme talebi.</p>
+        <p data-lang="en">Instant in-app account deletion steps and email fallback instructions for users who uninstalled the app.</p>
+        <span class="card-arrow" data-lang="tr">Adımları Gör &rarr;</span>
+        <span class="card-arrow" data-lang="en">View Steps &rarr;</span>
+      </a>
+    </section>
+
+    <section class="callout" style="margin-top: 24px;">
+      <div class="callout-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+          <polyline points="22,6 12,13 2,6" />
+        </svg>
+        <span data-lang="tr">Veri Sorumlusu &amp; Geliştirici Desteği</span>
+        <span data-lang="en">Data Controller &amp; Developer Support</span>
+      </div>
+      <p style="margin-bottom: 0;" data-lang="tr">
+        Veri Sorumlusu: <strong>Ahmet Turan Koçak</strong> &middot; Destek ve KVKK Başvuruları: <a href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a>
+      </p>
+      <p style="margin-bottom: 0;" data-lang="en">
+        Data Controller: <strong>Ahmet Turan Koçak</strong> &middot; Support &amp; Privacy Inquiries: <a href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a>
+      </p>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="./assets/logo.png" alt="CarDex Emblem" width="24" height="24" class="footer-logo" />
+        <span>© 2026 CarDex — Ahmet Turan Koçak</span>
+      </div>
+      <div class="footer-links">
+        <a href="../">aturankocak.github.io</a>
+        <a href="./privacy.html" data-lang="tr">Gizlilik</a>
+        <a href="./privacy.html" data-lang="en">Privacy</a>
+        <a href="./terms.html" data-lang="tr">Koşullar</a>
+        <a href="./terms.html" data-lang="en">Terms</a>
+        <a href="./delete-account.html" data-lang="tr">Hesap Silme</a>
+        <a href="./delete-account.html" data-lang="en">Delete Account</a>
+      </div>
     </footer>
-  </div>
-  <script src="./lang.js"></script>
+  </main>
+
+  <script src="./lang.js?v=3"></script>
 </body>
 </html>
