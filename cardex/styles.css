@@ -368,6 +368,74 @@ h1 {
   gap: 18px;
 }
 
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  border-radius: 12px;
+  background: rgba(7, 13, 23, 0.72);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+
+.store-badge small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.store-badge strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 6px;
+  font-size: 0.9rem;
+}
+
+.legal-table th,
+.legal-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-muted);
+  vertical-align: top;
+  color: var(--text-body);
+}
+
+.legal-table th {
+  color: var(--text-primary);
+  font-weight: 600;
+  background: rgba(7, 13, 23, 0.5);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
 .card {
   background: var(--surface-card);
   backdrop-filter: blur(12px);
@@ -742,7 +810,8 @@ body.lang-en .toc-bar[data-lang="en"] {
     margin-right: auto;
   }
 
-  .cta-row {
+  .cta-row,
+  .store-badges {
     justify-content: center;
   }
 
@@ -781,7 +850,8 @@ body.lang-en .toc-bar[data-lang="en"] {
     border-radius: 10px;
   }
 
-  .grid-2 {
+  .grid-2,
+  .grid-4 {
     grid-template-columns: 1fr;
   }
 
