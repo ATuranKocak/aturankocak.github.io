@@ -48,15 +48,15 @@
 
   <main class="container container-narrow">
     <section class="page-header">
-      <span class="pill-badge" data-lang="tr">Son Güncelleme: 13 Aralık 2026 &middot; Google Play, App Store &amp; KVKK</span>
-      <span class="pill-badge" data-lang="en">Last Updated: December 13, 2026 &middot; Google Play, App Store &amp; Privacy</span>
+      <span class="pill-badge" data-lang="tr">Son Güncelleme: 17 Aralık 2026 &middot; Google Play, App Store &amp; KVKK</span>
+      <span class="pill-badge" data-lang="en">Last Updated: December 17, 2026 &middot; Google Play, App Store &amp; Privacy</span>
       <h1 data-lang="tr">CarDex - Araç Bakım Asistanı Hesap ve Veri Silme</h1>
       <h1 data-lang="en">CarDex - Araç Bakım Asistanı Account &amp; Data Deletion</h1>
       <p class="subtitle" style="margin-bottom: 0;" data-lang="tr">
-        Hesabınızı ve ilişkili tüm araç, bakım, yakıt ve ekspertiz verilerinizi uygulama içinden <strong>6 haneli e-posta doğrulama kodu</strong> ile anında veya e-posta talebiyle kalıcı olarak silebilirsiniz.
+        Hesabınızı ve ilişkili tüm araç, bakım, yakıt ve ekspertiz verilerinizi uygulama içinden anında (Apple ile giriş yapanlarda Face ID/Touch ID yeniden doğrulaması ve otomatik Apple token iptali; E-posta/Google ile giriş yapanlarda 6 haneli doğrulama koduyla) veya destek e-postası üzerinden kalıcı olarak silebilirsiniz.
       </p>
       <p class="subtitle" style="margin-bottom: 0;" data-lang="en">
-        Permanently delete your account and all associated vehicle, maintenance, fuel, and inspection records immediately in-app using a <strong>6-digit email verification code</strong> or via email request.
+        Permanently delete your account and all associated vehicle, maintenance, fuel, and inspection records immediately in-app (via native Apple re-authentication and automatic Apple token revocation for Apple Sign-In users, or a 6-digit email verification code for Email/Google users) or via support email.
       </p>
       <div class="meta-chips">
         <span class="meta-chip" data-lang="tr">Geliştirici: Ahmet Turan Koçak</span>
@@ -74,19 +74,25 @@
         <ol class="step-list">
           <li class="step-item">
             <span class="step-circle">1.</span>
-            <span><strong>CarDex - Araç Bakım Asistanı</strong> uygulamasını açın ve <strong>Profil / Ayarlar</strong> ekranına girin.</span>
+            <span><strong>CarDex - Araç Bakım Asistanı</strong> uygulamasını açın ve alt menüden <strong>Profil</strong> sekmesine girin.</span>
           </li>
           <li class="step-item">
             <span class="step-circle">2.</span>
-            <span>Sayfanın en altındaki <strong>Hesabımı Sil</strong> butonuna dokunun.</span>
+            <span>Sayfanın alt bölümündeki <strong>Hesabımı Sil</strong> butonuna dokunun.</span>
           </li>
           <li class="step-item">
             <span class="step-circle">3.</span>
-            <span><strong>E-posta, Google veya Apple</strong> ile giriş yapan <strong>tüm kullanıcılar</strong> için kayıtlı e-posta adresinize Brevo altyapısı üzerinden <strong>6 haneli tek kullanımlık doğrulama kodu</strong> gönderilir. Kodu ekrana girerek silme işlemini onaylayın.</span>
+            <div>
+              <span>Giriş yönteminize göre güvenlik doğrulamasını tamamlayın:</span>
+              <ul style="margin: 8px 0 0 18px;">
+                <li><strong>Apple ile giriş yaptıysanız (iOS):</strong> Yerel Apple kimlik doğrulaması (Face ID / Touch ID / Apple parolası) istenir. Onaylandığında sunucu tarafında <strong>Apple Token Revoke</strong> (<code>appleid.apple.com/auth/revoke</code> üzerinden yetkilendirme ve yenileme belirteci iptali) otomatik olarak çalıştırılır.</li>
+                <li><strong>E-posta veya Google ile giriş yaptıysanız:</strong> Kayıtlı e-posta adresinize Brevo üzerinden gönderilen <strong>6 haneli tek kullanımlık doğrulama kodunu</strong> girerek işlemi onaylayın.</li>
+              </ul>
+            </div>
           </li>
           <li class="step-item">
             <span class="step-circle">4.</span>
-            <span><strong>Apple Token Revoke &amp; Kalıcı Silme:</strong> Sign in with Apple ile giriş yapmış kullanıcıların Apple yetki belirteci (refresh/access token) sunucu tarafından otomatik olarak <strong>iptal edilir (Apple Token Revoke)</strong>. Ardından hesabınız, kayıtlı tüm araçlarınız, bakım ve masraf geçmişiniz ile yüklediğiniz fotoğraflar sunucularımızdan <strong>anında ve kalıcı olarak</strong> silinir; ek bir saklama süresi uygulanmaz.</span>
+            <span><strong>Kalıcı Silme ve Saklama:</strong> Onay tamamlandığında hesabınız ve tüm verileriniz sunucularımızdan <strong>anında ve kalıcı olarak</strong> silinir; yasal zorunluluk veya geçici yedekleme amacıyla ek bir saklama süresi uygulanmaz.</span>
           </li>
         </ol>
       </section>
@@ -114,9 +120,9 @@
           <li>Hesap profili (ad, e-posta, şifrelenmiş parola, kimlik doğrulama kayıtları ve JWT oturum belirteçleri)</li>
           <li>Sign in with Apple yetki belirteci (otomatik Apple Token Revoke) ve Google Sign-In bağlantısı</li>
           <li>Tüm araç kayıtları (plaka, marka/model, kategori, kilometre geçmişi)</li>
-          <li>Tüm bakım kayıtları, yakıt ve AdBlue dolum geçmişi</li>
-          <li>Tüm hatırlatmalar (TÜVTÜRK, sigorta, K1-K2, SRC, takograf, kış lastiği, akıllı takip)</li>
-          <li>Tüm kaporta / motosiklet ekspertiz kayıtları ve yüklenmiş kanıt fotoğrafları</li>
+          <li>Tüm bakım/servis kayıtları, dışa aktarılan bakım raporları ve ekspertiz (kaporta/motosiklet) kayıtları ile yüklenmiş fotoğraflar</li>
+          <li>Tüm yakıt, şarj ve AdBlue dolum geçmişi ile harcama kayıtları</li>
+          <li>Tüm resmi işlemler ve hatırlatmalar (TÜVTÜRK, sigorta, K1-K2, SRC, takograf, kış lastiği, akıllı takip)</li>
         </ul>
         <div class="callout danger" style="margin-bottom: 0;">
           <strong>Dikkat:</strong> Silme işlemi geri alınamaz. Silinen araç ve bakım geçmişi sonradan kurtarılamaz.
@@ -129,6 +135,28 @@
           CarDex hesabınızı tamamen kapatmadan da uygulama içindeki <strong>Garajım</strong>, <strong>Bakım</strong> veya <strong>Harcamalar</strong> sekmelerinden tekil araç kayıtlarını, bakım geçmişini, masraf kayıtlarını ve yüklediğiniz fotoğrafları <strong>Sil (çöp kutusu)</strong> butonuyla <strong>anında ve kalıcı olarak</strong> silebilirsiniz; ek bir saklama süresi uygulanmaz.
         </p>
       </section>
+
+      <section class="card legal-card">
+        <h2><span class="section-num">5.</span> Apple Cihazından Manuel Bağlantı Kaldırma</h2>
+        <p>iPhone veya iPad ayarlarınızdan CarDex için Apple ile Giriş Yap bağlantısını istediğiniz zaman manuel olarak durdurabilirsiniz:</p>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-circle">1.</span>
+            <span>Cihazınızda <strong>Ayarlar &rarr; [Adınız] &rarr; Giriş Yapma ve Güvenlik &rarr; Apple ile Giriş Yap</strong> menüsüne gidin.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-circle">2.</span>
+            <span>Uygulamalar listesinden <strong>CarDex</strong>'i seçin.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-circle">3.</span>
+            <span><strong>Apple Hesabını Kullanmayı Durdur</strong> seçeneğine dokunun.</span>
+          </li>
+        </ol>
+        <div class="callout warning" style="margin-bottom: 0;">
+          <strong>Önemli Not:</strong> Bu işlem yalnızca Apple giriş bağlantısını durdurur. CarDex içindeki tüm araç ve kayıt verilerinizi kalıcı olarak silmek için uygulama içindeki <strong>Profil &rarr; Hesabımı Sil</strong> seçeneğini veya <a href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a> destek e-posta adresini kullanmanız gerekir.
+        </div>
+      </section>
     </div>
 
     <!-- ENGLISH CONTENT -->
@@ -138,7 +166,7 @@
         <ol class="step-list">
           <li class="step-item">
             <span class="step-circle">1.</span>
-            <span>Open the <strong>CarDex - Araç Bakım Asistanı</strong> app and go to the <strong>Profile / Settings</strong> screen.</span>
+            <span>Open the <strong>CarDex - Araç Bakım Asistanı</strong> app and go to the <strong>Profile</strong> tab.</span>
           </li>
           <li class="step-item">
             <span class="step-circle">2.</span>
@@ -146,11 +174,17 @@
           </li>
           <li class="step-item">
             <span class="step-circle">3.</span>
-            <span>For <strong>all users</strong> (whether signed in with <strong>Email, Google, or Apple</strong>), a one-time <strong>6-digit verification code</strong> is sent to your registered email address via Brevo. Enter the code on screen to confirm deletion.</span>
+            <div>
+              <span>Complete verification according to your sign-in method:</span>
+              <ul style="margin: 8px 0 0 18px;">
+                <li><strong>If you signed in with Apple (iOS):</strong> Native Apple re-authentication (Face ID / Touch ID / Apple password) is prompted. Once confirmed, the server automatically performs <strong>Apple Token Revocation</strong> via <code>appleid.apple.com/auth/revoke</code>.</li>
+                <li><strong>If you signed in with Email or Google:</strong> Enter the <strong>6-digit one-time verification code</strong> sent to your registered email address via Brevo to confirm.</li>
+              </ul>
+            </div>
           </li>
           <li class="step-item">
             <span class="step-circle">4.</span>
-            <span><strong>Apple Token Revoke &amp; Permanent Deletion:</strong> For users signed in with Sign in with Apple, the server automatically performs <strong>Apple Token Revocation</strong>. Your account, all registered vehicles, maintenance and expense records, and uploaded photos are then deleted <strong>immediately and permanently</strong> from our servers with no additional retention period.</span>
+            <span><strong>Permanent Deletion &amp; Retention:</strong> Once confirmed, your account and all associated data are deleted <strong>immediately and permanently</strong> from our servers with no additional retention period for backups or other purposes.</span>
           </li>
         </ol>
       </section>
@@ -178,9 +212,9 @@
           <li>Account profile (name, email, hashed password, authentication credentials, and JWT refresh tokens)</li>
           <li>Sign in with Apple authorization token (automatic Apple Token Revoke) and Google Sign-In link</li>
           <li>All registered vehicles (license plate, brand/model, category, mileage history)</li>
-          <li>All maintenance logs, fuel logs, and AdBlue logs</li>
-          <li>All reminders (TÜVTÜRK, insurance, K1-K2, SRC, tachograph, winter tires, Smart Tracking)</li>
-          <li>All body/motorcycle condition ekspertiz records and uploaded evidence photos</li>
+          <li>All maintenance/service records, exported maintenance reports, and body/motorcycle inspection (ekspertiz) records with uploaded photos</li>
+          <li>All fuel, charging, and AdBlue logs as well as expense records</li>
+          <li>All official procedures and reminders (TÜVTÜRK, insurance, K1-K2, SRC, tachograph, winter tires, Smart Tracking)</li>
         </ul>
         <div class="callout danger" style="margin-bottom: 0;">
           <strong>Warning:</strong> Deletion is permanent and irreversible. Deleted records cannot be recovered.
@@ -192,6 +226,28 @@
         <p>
           Without closing your CarDex account, you can delete individual vehicle records, maintenance history, expense records, and uploaded photos directly from the <strong>My Garage</strong>, <strong>Maintenance</strong>, or <strong>Expenses</strong> tabs using the <strong>Delete (trash)</strong> button; they are removed <strong>immediately and permanently</strong> with no additional retention period.
         </p>
+      </section>
+
+      <section class="card legal-card">
+        <h2><span class="section-num">5.</span> Manually Disconnect Sign in with Apple on Your Device</h2>
+        <p>You can stop using Sign in with Apple for CarDex at any time from your iPhone or iPad settings:</p>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-circle">1.</span>
+            <span>Go to <strong>Settings &rarr; [Your Name] &rarr; Sign-In &amp; Security &rarr; Sign in with Apple</strong>.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-circle">2.</span>
+            <span>Select <strong>CarDex</strong> from the app list.</span>
+          </li>
+          <li class="step-item">
+            <span class="step-circle">3.</span>
+            <span>Tap <strong>Stop Using Apple ID</strong>.</span>
+          </li>
+        </ol>
+        <div class="callout warning" style="margin-bottom: 0;">
+          <strong>Important Note:</strong> This action only stops the Apple login connection. To permanently delete all your vehicles and records inside CarDex, you must use <strong>Profile &rarr; Delete My Account</strong> in the app or email <a href="mailto:ahmetkck0658@gmail.com">ahmetkck0658@gmail.com</a>.
+        </div>
       </section>
     </div>
 
